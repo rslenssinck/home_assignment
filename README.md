@@ -20,3 +20,6 @@ Packages used:
 * numpy
 * glob
 
+Classmate Feedback:
+* I really like that your code is short and clear with brief comments. I also like the colours you chose for your figures.
+* One small suggestion: maybe you could add black edges to the histogram bars, so they're easier to tell apart (edgecolor). Also, you could move the cut coordinates a bit closer to the brightest spot, so the lines go through the hotspot.
